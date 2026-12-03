@@ -19,20 +19,9 @@ Perubahan ukuran teks menggunakan fungsi `setState()`.
 
 ## Dokumentasi
 
-| Dokumentasi |
-|:---:|
-| ![Tampilan Utama](screenshots/tampilan-utama.png) |
-| **Tampilan Utama** |
-
-| Dokumentasi |
-|:---:|
-| ![Setelah Perbesar](screenshots/perbesar.png) |
-| **Setelah Perbesar** |
-
-| Dokumentasi |
-|:---:|
-| ![Setelah Perkecil](screenshots/perkecil.png) |
-| **Setelah Perkecil** |
+| 1. Tampilan Utama | 2. Setelah Perbesar | 3. Setelah Perkecil |
+|:---:|:---:|:---:|
+| ![Tampilan Utama](screenshots/tampilan-utama.png) | ![Perbesar](screenshots/perbesar.png) | ![Perkecil](screenshots/perkecil.png) |
 
 ## Teknologi yang Digunakan
 - Flutter
